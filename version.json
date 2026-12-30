@@ -1,12 +1,12 @@
 {
- "version": "2.6",
- "body": "## 🔧 Corrigé\n- **Modèles en ligne** : « Télécharger et ouvrir » fonctionne avec le vrai site de Creality\n- **Télécharger** : le modèle s'ouvre aussi, même dans une archive ZIP\n- **Connexion** demandée par le site : la fenêtre s'ouvre enfin",
+ "version": "2.7",
+ "body": "## 🔧 Corrigé\n- **Modèles en ligne** : le modèle s'ouvre toujours dans Préparer, comme dans Creality Print sur PC\n- La fenêtre « Envoyer ce fichier / Fichiers locaux » est supprimée\n\n## 🖨️ Pour imprimer\n- Télécharger et ouvrir, puis Découper, puis Imprimer : la fenêtre d'impression s'ouvre toute seule",
  "assets": [
   {
-   "name": "BanbanPrinter-2.6.apk",
-   "size": 103880890,
-   "digest": "sha256:e303b668269e86805082815cbfd7113748cc7e12ab65b9e816ad8997e97e68ba",
-   "browser_download_url": "https://raw.githubusercontent.com/BanBanS30/banban-printer/main/BanbanPrinter-2.6.apk"
+   "name": "BanbanPrinter-2.7.apk",
+   "size": 103884986,
+   "digest": "sha256:81b45941c1679ed23662a6f3e7e933332d6c501e49a263cb87c0d6c72657c28f",
+   "browser_download_url": "https://raw.githubusercontent.com/BanBanS30/banban-printer/main/BanbanPrinter-2.7.apk"
   }
  ]
 }
