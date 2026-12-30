@@ -1,0 +1,12 @@
+{
+ "version": "2.2",
+ "body": "Première mise à jour installée directement depuis l'appli.\n\n- Les prochaines versions arriveront ici toutes seules.\n- Suite prévue : version 64 bits pour les tablettes récentes et corrections de bugs.",
+ "assets": [
+  {
+   "name": "BanbanPrinter-2.2.apk",
+   "size": 78609430,
+   "digest": "sha256:5a7216893ed26e6dc232fc64d56e72e65c2811ebc8726193244df36c05022389",
+   "browser_download_url": "https://raw.githubusercontent.com/BanBanS30/banban-printer/essai/BanbanPrinter-2.2.apk"
+  }
+ ]
+}
