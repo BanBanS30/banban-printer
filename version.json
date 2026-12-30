@@ -1,12 +1,12 @@
 {
- "version": "2.4",
- "body": "## ✨ Nouveautés\n- **Bouton vert** en bas à droite tant qu'une mise à jour attend\n- **64 bits** : moteur 3D adapté aux tablettes récentes\n\n## 🔧 Corrigé\n- **Mises à jour** : installées par l'installateur d'Android, sans boucle",
+ "version": "2.5",
+ "body": "## 🔧 Corrigé\n- **Modèles en ligne** : « Télécharger et ouvrir » ouvre le modèle dans Préparer\n- Plusieurs fichiers téléchargés ensemble s'ouvrent tous\n- Un nom comme « Vase v1.2 » ne bloque plus l'ouverture\n\n## ✨ Nouveautés\n- **Messages d'erreur** : si quelque chose échoue, l'appli dit pourquoi\n- **Journal des erreurs** à copier, dans Plus puis Aide",
  "assets": [
   {
-   "name": "BanbanPrinter-2.4.apk",
-   "size": 103872698,
-   "digest": "sha256:590cfb9d9c12a37e7adef4f4ef8ac5f04947d45055ffa5bd5f31dbde01663769",
-   "browser_download_url": "https://raw.githubusercontent.com/BanBanS30/banban-printer/main/BanbanPrinter-2.4.apk"
+   "name": "BanbanPrinter-2.5.apk",
+   "size": 103880890,
+   "digest": "sha256:27c27230032016704c88f7777dfacbbcd206fee6d987962c0a3341055d3ce55b",
+   "browser_download_url": "https://raw.githubusercontent.com/BanBanS30/banban-printer/main/BanbanPrinter-2.5.apk"
   }
  ]
 }
