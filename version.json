@@ -1,12 +1,12 @@
 {
- "version": "2.5",
- "body": "## 🔧 Corrigé\n- **Modèles en ligne** : « Télécharger et ouvrir » ouvre le modèle dans Préparer\n- Plusieurs fichiers téléchargés ensemble s'ouvrent tous\n- Un nom comme « Vase v1.2 » ne bloque plus l'ouverture\n\n## ✨ Nouveautés\n- **Messages d'erreur** : si quelque chose échoue, l'appli dit pourquoi\n- **Journal des erreurs** à copier, dans Plus puis Aide",
+ "version": "2.6",
+ "body": "## 🔧 Corrigé\n- **Modèles en ligne** : « Télécharger et ouvrir » fonctionne avec le vrai site de Creality\n- **Télécharger** : le modèle s'ouvre aussi, même dans une archive ZIP\n- **Connexion** demandée par le site : la fenêtre s'ouvre enfin",
  "assets": [
   {
-   "name": "BanbanPrinter-2.5.apk",
+   "name": "BanbanPrinter-2.6.apk",
    "size": 103880890,
-   "digest": "sha256:27c27230032016704c88f7777dfacbbcd206fee6d987962c0a3341055d3ce55b",
-   "browser_download_url": "https://raw.githubusercontent.com/BanBanS30/banban-printer/main/BanbanPrinter-2.5.apk"
+   "digest": "sha256:e303b668269e86805082815cbfd7113748cc7e12ab65b9e816ad8997e97e68ba",
+   "browser_download_url": "https://raw.githubusercontent.com/BanBanS30/banban-printer/main/BanbanPrinter-2.6.apk"
   }
  ]
 }
