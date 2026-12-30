@@ -6,7 +6,7 @@ Version tablette de Creality Print, faite à partir de son vrai code libre. Proj
 
 ## 📥 Télécharger
 
-**[Télécharger Banban Printer 2.2 (APK)](https://github.com/BanBanS30/banban-printer/raw/main/BanbanPrinter-2.2.apk)**
+**[Télécharger Banban Printer 2.3 (APK)](https://github.com/BanBanS30/banban-printer/raw/main/BanbanPrinter-2.3.apk)**
 
 1. Ouvre le lien sur ta tablette et télécharge le fichier.
 2. Ouvre-le, puis autorise l'installation si Android le demande.

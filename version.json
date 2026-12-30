@@ -1,12 +1,12 @@
 {
- "version": "2.2",
- "body": "## ✨ Nouveautés\n- **Peinture au doigt** : couleurs, supports et couture\n- **STEP et SVG** : les fichiers s'ouvrent directement\n- **Calibrations** : température, débit, rétraction…\n- **Réglages** de l'imprimante et du filament\n- **Mises à jour** directement dans l'appli\n\n## 🔧 Corrigé\n- Les réglages du filament ne se perdent plus\n- Le projet revient si le moteur 3D s'arrête\n\n## 🚀 Bientôt\n- Version 64 bits pour les tablettes récentes",
+ "version": "2.3",
+ "body": "## 🔧 Corrigé\n- **Mise à jour en boucle** : l'installation passe maintenant par l'installateur d'Android\n- La fenêtre ne revient plus sans arrêt pour la même version",
  "assets": [
   {
-   "name": "BanbanPrinter-2.2.apk",
+   "name": "BanbanPrinter-2.3.apk",
    "size": 78609430,
-   "digest": "sha256:f451497b3b68713777dfee4410d9bbe52896b307c7470b62e1df45ad466f0ab1",
-   "browser_download_url": "https://raw.githubusercontent.com/BanBanS30/banban-printer/main/BanbanPrinter-2.2.apk"
+   "digest": "sha256:5a304414a4c9aa4e0c6399c8eddf4ebacfc46550d6dabbd08979cbaa6e5001b2",
+   "browser_download_url": "https://raw.githubusercontent.com/BanBanS30/banban-printer/main/BanbanPrinter-2.3.apk"
   }
  ]
 }
