@@ -1,12 +1,12 @@
 {
- "version": "2.3",
- "body": "## 🔧 Corrigé\n- **Mise à jour en boucle** : l'installation passe maintenant par l'installateur d'Android\n- La fenêtre ne revient plus sans arrêt pour la même version",
+ "version": "2.4",
+ "body": "## ✨ Nouveautés\n- **Bouton vert** en bas à droite tant qu'une mise à jour attend\n- **64 bits** : moteur 3D adapté aux tablettes récentes\n\n## 🔧 Corrigé\n- **Mises à jour** : installées par l'installateur d'Android, sans boucle",
  "assets": [
   {
-   "name": "BanbanPrinter-2.3.apk",
-   "size": 78609430,
-   "digest": "sha256:5a304414a4c9aa4e0c6399c8eddf4ebacfc46550d6dabbd08979cbaa6e5001b2",
-   "browser_download_url": "https://raw.githubusercontent.com/BanBanS30/banban-printer/main/BanbanPrinter-2.3.apk"
+   "name": "BanbanPrinter-2.4.apk",
+   "size": 103872698,
+   "digest": "sha256:590cfb9d9c12a37e7adef4f4ef8ac5f04947d45055ffa5bd5f31dbde01663769",
+   "browser_download_url": "https://raw.githubusercontent.com/BanBanS30/banban-printer/main/BanbanPrinter-2.4.apk"
   }
  ]
 }
