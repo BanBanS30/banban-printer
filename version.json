@@ -1,12 +1,18 @@
 {
- "version": "2.7",
- "body": "## 🔧 Corrigé\n- **Modèles en ligne** : le modèle s'ouvre toujours dans Préparer, comme dans Creality Print sur PC\n- La fenêtre « Envoyer ce fichier / Fichiers locaux » est supprimée\n\n## 🖨️ Pour imprimer\n- Télécharger et ouvrir, puis Découper, puis Imprimer : la fenêtre d'impression s'ouvre toute seule",
+ "version": "2.8",
+ "body": "## 🖨️ Imprimer directement depuis l'appli\n- **L'impression démarre toute seule** : plus besoin d'aller la lancer sur l'imprimante\n- Si l'imprimante perd un morceau du fichier, l'appli le voit et le renvoie\n- L'appli vérifie que l'imprimante a bien démarré, et te dit pourquoi si ce n'est pas le cas\n- Un double appui sur Imprimer n'envoie plus le fichier deux fois\n\n## ⏯️ Pause, reprise et arrêt\n- **Les boutons restent toujours là**, même quand l'imprimante est occupée\n- Tu peux arrêter une impression pendant que la pause se prépare\n- Si tu appuies sur Reprendre trop tôt, l'appli s'en souvient et relance dès que possible\n- Un message te dit ce que fait l'imprimante\n\n## 📶 Connexion\n- Après une petite coupure de Wi-Fi, l'imprimante revient en quelques secondes au lieu d'une demi-minute\n- Une pause ou un arrêt demandé pendant une courte coupure part dès le retour\n\n## 🐞 Grande chasse aux bugs\n- Appuyer sur Annuler n'affiche plus de fausse erreur\n- « Vidéo Timelapse » et « Sélectionner tout » ne se chevauchent plus avec le reste\n- Des phrases mal traduites sont corrigées\n- Mise à jour deux fois plus légère sur les tablettes récentes",
  "assets": [
   {
-   "name": "BanbanPrinter-2.7.apk",
-   "size": 103884986,
-   "digest": "sha256:81b45941c1679ed23662a6f3e7e933332d6c501e49a263cb87c0d6c72657c28f",
-   "browser_download_url": "https://raw.githubusercontent.com/BanBanS30/banban-printer/main/BanbanPrinter-2.7.apk"
+   "name": "BanbanPrinter-2.8-64.apk",
+   "size": 53528541,
+   "digest": "sha256:4b3278a97d657f26496dfb73eba8a476ad29e356c93befe62bbf632e0552822a",
+   "browser_download_url": "https://raw.githubusercontent.com/BanBanS30/banban-printer/main/BanbanPrinter-2.8-64.apk"
+  },
+  {
+   "name": "BanbanPrinter-2.8.apk",
+   "size": 77264974,
+   "digest": "sha256:74dcf3fdc03c9be6e346953209da5c11dc143aaa110bc0fdf070d01cf0882ea3",
+   "browser_download_url": "https://raw.githubusercontent.com/BanBanS30/banban-printer/main/BanbanPrinter-2.8.apk"
   }
  ]
 }
